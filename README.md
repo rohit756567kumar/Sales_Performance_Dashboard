@@ -137,5 +137,5 @@ A reconciliation check in the Cleaning Log confirms that every removed row is ex
 
 ## Author
 
-**[Rohit Kumar]**
-[LinkedIn]([https://www.linkedin.com/in/your-profile](https://www.linkedin.com/in/rohit-kumar-974bb21b1/)) | [Email](rohit756567@gmail.com)
+**Rohit Kumar**
+[LinkedIn](https://www.linkedin.com/in/your-profile](https://www.linkedin.com/in/rohit-kumar-974bb21b1/) | [Email](rohit756567@gmail.com)
